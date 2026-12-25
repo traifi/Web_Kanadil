@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гранат — армянские бизнес-ланчи с доставкой по Москве</title>
+
+    <!-- Bootstrap 5 и иконки Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Шрифт Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Свои стили: только то, чего нет в Bootstrap -->
+    <link rel="stylesheet" href="CSS/landing.css">
+</head>
+<body>
+
+    <!-- ==================== МЕНЮ ==================== -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 granat-text" href="landing.html">Гранат</a>
+
+            <!-- Кнопка-бургер для телефонов -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#mainNav" aria-controls="mainNav"
+                    aria-expanded="false" aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">О нас</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lunch.html">Собрать ланч</a></li>
+                    <li class="nav-item"><a class="nav-link" href="checkout.html">Оформить заказ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="orders.html">Заказы</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+                    <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                        <a class="btn btn-granat" href="lunch.html">Заказать</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero text-white">
+        <div class="container py-5">
+            <div class="row py-lg-5">
+                <div class="col-lg-7 py-lg-5">
+                    <span class="badge text-bg-light mb-3">Армянская кухня · Москва</span>
+                    <h1 class="display-2 fw-bold">Гранат</h1>
+                    <p class="lead mb-4">
+                        Готовим блюда армянской кухни по традиционным рецептам и привозим
+                        горячие бизнес-ланчи в любую точку Москвы к назначенному времени.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <a href="lunch.html" class="btn btn-granat btn-lg px-4">Собрать ланч</a>
+                        <a href="#features" class="btn btn-outline-light btn-lg px-4">Почему мы</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ПРЕИМУЩЕСТВА ==================== -->
+    <section id="features" class="py-5">
+        <div class="container py-lg-4">
+            <h2 class="text-center fw-bold mb-2">Почему выбирают «Гранат»</h2>
+            <p class="text-center text-secondary mb-5">Вкусно, быстро и без лишних хлопот</p>
+
+            <!-- 1 колонка на телефоне, 2 на планшете, 3 на компьютере -->
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3"><i class="bi bi-book"></i></div>
+                            <h3 class="h5 card-title">Традиционные рецепты</h3>
+                            <p class="card-text text-secondary">
+                                Готовим по семейным рецептам: хашлама, толма, кюфта и другие блюда армянской кухни.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3"><i class="bi bi-clock"></i></div>
+                            <h3 class="h5 card-title">Точно ко времени</h3>
+                            <p class="card-text text-secondary">
+                                Привозим обед к назначенному времени без опозданий.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3"><i class="bi bi-box-seam"></i></div>
+                            <h3 class="h5 card-title">Бесплатная упаковка</h3>
+                            <p class="card-text text-secondary">
+                                Надёжно упаковываем блюда в удобные контейнеры, еда доезжает горячей.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3"><i class="bi bi-calendar-check"></i></div>
+                            <h3 class="h5 card-title">Каждый день</h3>
+                            <p class="card-text text-secondary">
+                                Доставляем ланчи без выходных с 10:00 до 22:00.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3"><i class="bi bi-ui-checks-grid"></i></div>
+                            <h3 class="h5 card-title">Комбо на любой вкус</h3>
+                            <p class="card-text text-secondary">
+                                Собирайте ланч из супа, главного блюда, салата и напитка. Десерт можно добавить к любому заказу.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card h-100 border-0 shadow-sm feature-card">
+                        <div class="card-body p-4">
+                            <div class="feature-icon mb-3"><i class="bi bi-heart"></i></div>
+                            <h3 class="h5 card-title">Для вегетарианцев</h3>
+                            <p class="card-text text-secondary">
+                                В каждой категории есть вегетарианские блюда: чечевичный суп, аджапсандал, сыр чечил.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ПРИЗЫВ К ДЕЙСТВИЮ ==================== -->
+    <section class="cta py-5 text-white text-center">
+        <div class="container py-3">
+            <h2 class="display-6 fw-bold mb-3">Соберите свой ланч за минуту</h2>
+            <p class="lead mb-4">
+                Выберите суп, главное блюдо, салат и напиток, а мы привезём заказ горячим.
+            </p>
+            <a href="lunch.html" class="btn btn-light btn-lg px-5">Собрать ланч</a>
+        </div>
+    </section>
+
+    <!-- ==================== ОБРАТНАЯ СВЯЗЬ И КОНТАКТЫ ==================== -->
+    <section id="contacts" class="py-5">
+        <div class="container py-lg-4">
+            <h2 class="text-center fw-bold mb-5">Свяжитесь с нами</h2>
+
+            <div class="row g-5">
+
+                <!-- Форма: 7 колонок из 12 на компьютере -->
+                <div class="col-lg-7">
+                    <form id="feedback-form" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="fb-name" class="form-label">Имя</label>
+                                <input type="text" class="form-control" id="fb-name" name="name" required>
+                                <div class="invalid-feedback">Введите ваше имя</div>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="fb-email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="fb-email" name="email" required>
+                                <div class="invalid-feedback">Введите корректный email</div>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="fb-message" class="form-label">Сообщение</label>
+                                <textarea class="form-control" id="fb-message" name="message" rows="5" required></textarea>
+                                <div class="invalid-feedback">Напишите ваше сообщение</div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="fb-agree" required>
+                                    <label class="form-check-label" for="fb-agree">
+                                        Согласен на обработку персональных данных
+                                    </label>
+                                    <div class="invalid-feedback">Необходимо ваше согласие</div>
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-granat btn-lg px-5">Отправить</button>
+                            </div>
+                        </div>
+                    </form>
+
+                    <!-- Сообщение об успешной отправке (изначально скрыто классом d-none) -->
+                    <div id="feedback-success" class="alert alert-success mt-4 d-none" role="alert">
+                        Спасибо! Мы получили ваше сообщение и скоро свяжемся с вами.
+                    </div>
+                </div>
+
+                <!-- Контакты: 5 колонок из 12 на компьютере -->
+                <div class="col-lg-5">
+                    <ul class="list-unstyled mb-0">
+                        <li class="d-flex gap-3 mb-4">
+                            <i class="bi bi-telephone fs-4 granat-text"></i>
+                            <div>
+                                <div class="fw-semibold">Телефон</div>
+                                <a href="tel:70000000000" class="link-body-emphasis text-decoration-none">+7-000-000-00-00</a>
+                            </div>
+                        </li>
+                        <li class="d-flex gap-3 mb-4">
+                            <i class="bi bi-envelope fs-4 granat-text"></i>
+                            <div>
+                                <div class="fw-semibold">Email</div>
+                                <a href="mailto:info@granat.example" class="link-body-emphasis text-decoration-none">info@granat.example</a>
+                            </div>
+                        </li>
+                        <li class="d-flex gap-3 mb-4">
+                            <i class="bi bi-geo-alt fs-4 granat-text"></i>
+                            <div>
+                                <div class="fw-semibold">Адрес</div>
+                                <span>Москва, доставка по всему городу</span>
+                            </div>
+                        </li>
+                        <li class="d-flex gap-3">
+                            <i class="bi bi-clock fs-4 granat-text"></i>
+                            <div>
+                                <div class="fw-semibold">Часы работы</div>
+                                <span>Ежедневно с 10:00 до 22:00</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ФУТЕР ==================== -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">Позвонить нам: <a href="tel:70000000000" class="link-light">+7-000-000-00-00</a></p>
+        </div>
+    </footer>
+
+    <!-- Скрипты Bootstrap (нужны для работы бургер-меню) и наш -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="JS/landing.js"></script>
+</body>
+</html>

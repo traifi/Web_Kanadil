@@ -16,94 +16,120 @@
         <nav>
             <a href="index.html">О нас</a>
             <a href="lunch.html" id="active">Собрать ланч</a>
-            <a href="#">Заказы</a>
+            <a href="checkout.html">Оформить заказ</a>
+            <a href="orders.html">Заказы</a>
             <a href="#Foot">Контакты</a>
         </nav>
     </header>
     <main>
+        <!-- Блок с доступными комбо -->
+        <section class="combos">
+            <h2>Доступные для заказа комбо</h2>
+            <div class="combos-grid">
+
+                <div class="combo">
+                    <div class="combo-dish"><img src="images/combo/soup.png" alt="Суп"><p>Суп</p></div>
+                    <div class="combo-dish"><img src="images/combo/main.png" alt="Главное блюдо"><p>Главное блюдо</p></div>
+                    <div class="combo-dish"><img src="images/combo/salad.png" alt="Салат"><p>Салат</p></div>
+                    <div class="combo-dish"><img src="images/combo/drink.png" alt="Напиток"><p>Напиток</p></div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-dish"><img src="images/combo/soup.png" alt="Суп"><p>Суп</p></div>
+                    <div class="combo-dish"><img src="images/combo/main.png" alt="Главное блюдо"><p>Главное блюдо</p></div>
+                    <div class="combo-dish"><img src="images/combo/drink.png" alt="Напиток"><p>Напиток</p></div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-dish"><img src="images/combo/soup.png" alt="Суп"><p>Суп</p></div>
+                    <div class="combo-dish"><img src="images/combo/salad.png" alt="Салат"><p>Салат</p></div>
+                    <div class="combo-dish"><img src="images/combo/drink.png" alt="Напиток"><p>Напиток</p></div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-dish"><img src="images/combo/main.png" alt="Главное блюдо"><p>Главное блюдо</p></div>
+                    <div class="combo-dish"><img src="images/combo/salad.png" alt="Салат"><p>Салат</p></div>
+                    <div class="combo-dish"><img src="images/combo/drink.png" alt="Напиток"><p>Напиток</p></div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-dish"><img src="images/combo/main.png" alt="Главное блюдо"><p>Главное блюдо</p></div>
+                    <div class="combo-dish"><img src="images/combo/drink.png" alt="Напиток"><p>Напиток</p></div>
+                </div>
+
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="images/combo/desert.png" alt="Десерт">
+                        <p>Десерт</p>
+                        <p class="combo-note">(Можно добавить к любому заказу)</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
         <section>
             <h2>Выберите суп</h2>
-            <div class="dishes">
-                <div class="dish">
-                    <img src="images/bozbash.png" alt="Бозбаш">
-                    <p class="price">195₽</p>
-                    <p class="name">Бозбаш</p>
-                    <p class="weight">350 г</p>
-                    <button>Добавить</button>
-                </div>
-                <div class="dish">
-                    <img src="images/spas.png" alt="Спас">
-                    <p class="price">185₽</p>
-                    <p class="name">Спас</p>
-                    <p class="weight">330 г</p>
-                    <button>Добавить</button>
-                </div>
-                <div class="dish">
-                    <img src="images/khash.png" alt="Хаш">
-                    <p class="price">270₽</p>
-                    <p class="name">Хаш</p>
-                    <p class="weight">330 г</p>
-                    <button>Добавить</button>
-                </div>
+            <div class="filters" data-category="soup">
+                <button type="button" class="filter" data-kind="fish">рыбный</button>
+                <button type="button" class="filter" data-kind="meat">мясной</button>
+                <button type="button" class="filter" data-kind="veg">вегетарианский</button>
             </div>
+            <div class="dishes" id="soup-dishes"></div>
         </section>
 
         <section>
             <h2>Выберите главное блюдо</h2>
-            <div class="dishes">
-                <div class="dish">
-                    <img src="images/tolma.png" alt="Толма">
-                    <p class="price">320₽</p>
-                    <p class="name">Толма</p>
-                    <p class="weight">250 г</p>
-                    <button>Добавить</button>
-                </div>
-                <div class="dish">
-                    <img src="images/khashlama.png" alt="Хашлама">
-                    <p class="price">450₽</p>
-                    <p class="name">Хашлама</p>
-                    <p class="weight">310 г</p>
-                    <button>Добавить</button>
-                </div>
-                <div class="dish">
-                    <img src="images/kufta.png" alt="Кюфта">
-                    <p class="price">380₽</p>
-                    <p class="name">Кюфта</p>
-                    <p class="weight">280 г</p>
-                    <button>Добавить</button>
-                </div>
+            <div class="filters" data-category="main">
+                <button type="button" class="filter" data-kind="fish">рыбное</button>
+                <button type="button" class="filter" data-kind="meat">мясное</button>
+                <button type="button" class="filter" data-kind="veg">вегетарианское</button>
             </div>
+            <div class="dishes" id="main-dishes"></div>
+        </section>
+
+        <section>
+            <h2>Выберите салат или стартер</h2>
+            <div class="filters" data-category="salad">
+                <button type="button" class="filter" data-kind="fish">рыбный</button>
+                <button type="button" class="filter" data-kind="meat">мясной</button>
+                <button type="button" class="filter" data-kind="veg">вегетарианский</button>
+            </div>
+            <div class="dishes" id="salad-dishes"></div>
         </section>
 
         <section>
             <h2>Выберите напиток</h2>
-            <div class="dishes">
-                <div class="dish">
-                    <img src="images/tan.png" alt="Тан">
-                    <p class="price">120₽</p>
-                    <p class="name">Тан</p>
-                    <p class="weight">300 мл</p>
-                    <button>Добавить</button>
-                </div>
-                <div class="dish">
-                    <img src="images/pomeg.png" alt="Гранатовый сок">
-                    <p class="price">150₽</p>
-                    <p class="name">Гранатовый сок</p>
-                    <p class="weight">300 мл</p>
-                    <button>Добавить</button>
-                </div>
-                <div class="dish">
-                    <img src="images/compote.png" alt="Компот из чернослива">
-                    <p class="price">110₽</p>
-                    <p class="name">Компот из чернослива</p>
-                    <p class="weight">300 мл</p>
-                    <button>Добавить</button>
-                </div>
+            <div class="filters" data-category="drink">
+                <button type="button" class="filter" data-kind="cold">холодный</button>
+                <button type="button" class="filter" data-kind="hot">горячий</button>
             </div>
+            <div class="dishes" id="drink-dishes"></div>
         </section>
+
+        <section>
+            <h2>Выберите десерт</h2>
+            <div class="filters" data-category="dessert">
+                <button type="button" class="filter" data-kind="small">маленькая порция</button>
+                <button type="button" class="filter" data-kind="medium">средняя порция</button>
+                <button type="button" class="filter" data-kind="large">большая порция</button>
+            </div>
+            <div class="dishes" id="dessert-dishes"></div>
+        </section>
+
+             <!-- Панель перехода к оформлению -->
+        <div class="checkout-panel" id="checkout-panel" hidden>
+            <p>Ваш заказ на сумму: <span id="panel-total">0₽</span></p>
+            <a href="checkout.html" id="checkout-link" class="disabled">Перейти к оформлению</a>
+        </div>
     </main>
     <footer id="Foot">
         <p>Позвонить нам: <a href="tel:70000000000">+7-000-000-00-00</a></p>
     </footer>
+
+    <script src="JS/dishes.js" defer></script>
+    <script src="JS/common.js" defer></script>
+    <script src="JS/render.js" defer></script>
+    <script src="JS/order.js" defer></script>
 </body>
 </html>
