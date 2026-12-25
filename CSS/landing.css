@@ -1,0 +1,87 @@
+:root {
+    --granat: #7a1f2b;
+    --granat-dark: #5e1721;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Чтобы при переходе по якорю меню не закрывало заголовок */
+section[id] {
+    scroll-margin-top: 70px;
+}
+
+.granat-text {
+    color: var(--granat);
+}
+
+/* Фирменные кнопки (Bootstrap 5.3 позволяет менять кнопки через переменные) */
+.btn-granat {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--granat);
+    --bs-btn-border-color: var(--granat);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--granat-dark);
+    --bs-btn-hover-border-color: var(--granat-dark);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--granat-dark);
+    --bs-btn-active-border-color: var(--granat-dark);
+}
+
+.navbar .nav-link:hover {
+    color: var(--granat);
+}
+
+/* Первый блок: фото на фоне + тёмный слой сверху, чтобы белый текст читался */
+.hero {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("../images/hero.png") center / cover no-repeat;
+}
+
+/* Круглая иконка в карточке преимущества */
+.feature-icon {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #f8e6e3;
+    color: var(--granat);
+    font-size: 1.5rem;
+}
+
+.feature-card {
+    transition: transform 0.2s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Блок призыва к действию */
+.cta {
+    background-color: var(--granat);
+}
+
+/* Фирменный цвет у полей формы */
+.form-control:focus {
+    border-color: var(--granat);
+    box-shadow: 0 0 0 0.25rem rgba(122, 31, 43, 0.2);
+}
+
+.form-check-input:checked {
+    background-color: var(--granat);
+    border-color: var(--granat);
+}
+
+.form-check-input:focus {
+    border-color: var(--granat);
+    box-shadow: 0 0 0 0.25rem rgba(122, 31, 43, 0.2);
+}

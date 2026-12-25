@@ -55,7 +55,478 @@
     font-size: 16px;
 }
 
-/* Адаптивность страницы "Собрать ланч" */
+.order {
+    margin-bottom: 60px;
+}
+
+.order > h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.order-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.order-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-column h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+}
+
+.order-column label {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.order-column select,
+.order-column input[type="text"],
+.order-column input[type="email"],
+.order-column input[type="tel"],
+.order-column input[type="time"],
+.order-column textarea {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    padding: 8px 10px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 320px;
+}
+
+.order-column textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.checkbox-row,
+.radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.checkbox-row label,
+.radio-row label {
+    margin-bottom: 0;
+}
+
+.radio-title {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+.hint {
+    font-size: 14px;
+    font-style: italic;
+    color: gray;
+    margin: -10px 0 20px 0;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.form-buttons button {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.form-buttons button[type="submit"] {
+    background-color: black;
+    color: white;
+}
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.filter {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: tomato;
+    background: none;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.filter:hover {
+    background-color: #ffe9e5;
+}
+
+.filter.active {
+    background-color: #ffd6cf;
+}
+/* ==================== БЛОК "ДОСТУПНЫЕ КОМБО" ==================== */
+.combos > h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Сетка: по 3 варианта в строке */
+.combos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 20px;
+}
+
+/* Один вариант ланча: блюда в ряд */
+.combo {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+/* Одно блюдо: картинка сверху, подпись снизу */
+.combo-dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.combo-dish img {
+    width: 60px;
+    height: 60px;
+    margin: 0;
+    transition: transform 0.2s;
+}
+
+/* При наведении картинка приподнимается и увеличивается */
+.combo-dish img:hover {
+    transform: translateY(-8px) scale(1.2);
+}
+
+.combo-dish p {
+    margin: 6px 0 0 0;
+    font-size: 16px;
+}
+
+/* Пояснение у десерта: на 2 пункта меньше, чем подпись */
+.combo-dish .combo-note {
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* ==================== ФИЛЬТРЫ ==================== */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.filter {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: tomato;
+    background: none;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.filter:hover {
+    background-color: #ffe9e5;
+}
+
+.filter.active {
+    background-color: #ffd6cf;
+}
+
+/* ==================== КАРТОЧКИ БЛЮД ==================== */
+.dishes {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.dish {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    border-radius: 35px;
+    cursor: pointer;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+    background-color: white;
+    border: 2px solid transparent;
+}
+
+.dish:hover {
+    border: 2px solid tomato;
+}
+
+.dish:hover button {
+    background-color: tomato;
+}
+
+.dish img {
+    width: 100%;
+    border-radius: 35px;
+}
+
+.dish .price {
+    font-size: 22px;
+    margin: 15px 0 5px 0;
+}
+
+/* flex-grow: 1 растягивает название, поэтому вес и кнопка
+   у всех карточек в ряду оказываются на одном уровне */
+.dish .name {
+    font-size: 20px;
+    margin: 0 0 5px 0;
+    flex-grow: 1;
+}
+
+.dish .weight {
+    color: gray;
+    margin: 0;
+}
+
+.dish button {
+    background-color: #f1eee9;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: none;
+    margin-top: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+}
+
+/* ==================== ФОРМА ЗАКАЗА ==================== */
+.order {
+    margin-bottom: 60px;
+}
+
+.order > h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.order-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.order-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.order-column h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 15px 0;
+}
+
+.order-column label {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.order-column select,
+.order-column input[type="text"],
+.order-column input[type="email"],
+.order-column input[type="tel"],
+.order-column input[type="time"],
+.order-column textarea {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    padding: 8px 10px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 320px;
+}
+
+.order-column textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.checkbox-row,
+.radio-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.checkbox-row label,
+.radio-row label {
+    margin-bottom: 0;
+}
+
+.radio-title {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+.hint {
+    font-size: 14px;
+    font-style: italic;
+    color: gray;
+    margin: -10px 0 20px 0;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.form-buttons button {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid black;
+    background-color: white;
+}
+
+.form-buttons button[type="submit"] {
+    background-color: black;
+    color: white;
+}
+
+/* ==================== БЛОК "ВАШ ЗАКАЗ" ==================== */
+#order-empty {
+    font-size: 18px;
+    color: gray;
+}
+
+.order-item {
+    margin-bottom: 25px;
+}
+
+.order-category {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+.order-value {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* ==================== УВЕДОМЛЕНИЕ ==================== */
+.notification {
+    position: fixed;                  /* не двигается при прокрутке */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* центр по вертикали и горизонтали */
+    z-index: 1000;                    /* поверх всех остальных элементов */
+    width: 90%;
+    max-width: 600px;
+    padding: 50px 30px;
+    background-color: white;
+    border: 1px solid black;
+    text-align: center;
+}
+
+.notification p {
+    font-size: 22px;
+    margin: 0 0 40px 0;
+}
+
+.notification button {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    padding: 10px 50px;
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.notification button:hover {
+    background-color: black;
+    color: white;
+}
+
+/* ==================== АДАПТИВНОСТЬ ==================== */
+@media (max-width: 800px) {
+    .dishes {
+        grid-template-columns: 1fr 1fr;
+    }
+    .combos-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    nav {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        text-align: center;
+    }
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav a {
+        font-size: 24px;
+    }
+    section h2 {
+        text-align: center;
+    }
+    .dishes {
+        grid-template-columns: 1fr;
+    }
+    .combos-grid {
+        grid-template-columns: 1fr;
+    }
+    .combo {
+        flex-wrap: wrap;
+    }
+    .order-form {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 800px) {
+    .combos-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .combos-grid {
+        grid-template-columns: 1fr;
+    }
+    .combo {
+        flex-wrap: wrap;
+    }
+}
+
 @media (max-width: 800px) {
     .dishes {
         grid-template-columns: 1fr 1fr;
@@ -82,4 +553,80 @@
     .dishes {
         grid-template-columns: 1fr;
     }
+        .order-form {
+        grid-template-columns: 1fr;
+    }
+}
+/* Выбранное блюдо */
+.dish.selected {
+    border: 2px solid tomato;
+}
+
+/* Липкая панель перехода к оформлению */
+.checkout-panel {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px 25px;
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 15px 15px 0 0;
+}
+
+.checkout-panel p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.checkout-panel a {
+    padding: 10px 25px;
+    border-radius: 10px;
+    background-color: tomato;
+    color: white;
+}
+
+.checkout-panel a:hover {
+    color: white;
+    opacity: 0.85;
+}
+
+/* Недоступная ссылка */
+.checkout-panel a.disabled {
+    background-color: #cccccc;
+    pointer-events: none;
+}
+
+/* Сообщение "Ничего не выбрано" на странице оформления */
+#checkout-empty {
+    font-size: 18px;
+    color: gray;
+}
+
+#checkout-empty a {
+    color: tomato;
+}
+#order-empty {
+    font-size: 18px;
+    color: gray;
+}
+
+.order-item {
+    margin-bottom: 25px;
+}
+
+.order-category {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 5px 0;
+}
+
+.order-value {
+    font-size: 18px;
+    margin: 0;
 }

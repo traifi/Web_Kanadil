@@ -1,0 +1,208 @@
+/* ==================== ТАБЛИЦА ЗАКАЗОВ ==================== */
+.table-wrapper {
+    overflow-x: auto; /* на узком экране таблица прокручивается, а не ломает страницу */
+}
+
+.orders-table {
+    width: 100%;
+    max-width: none;
+    border-collapse: collapse;
+}
+
+.orders-table th,
+.orders-table td {
+    border: none;
+    border-bottom: 1px solid #dddddd;
+    padding: 18px 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.orders-table th {
+    font-weight: 700;
+}
+
+.orders-table td.composition {
+    text-align: left;
+    min-width: 220px;
+}
+
+.orders-table td.actions {
+    white-space: nowrap;
+}
+
+#orders-empty {
+    font-size: 18px;
+    color: gray;
+}
+
+#orders-empty a {
+    color: tomato;
+}
+
+/* Кнопки-иконки */
+.icon-button {
+    background: none;
+    border: none;
+    padding: 4px 6px;
+    font-size: 18px;
+    color: #222222;
+    cursor: pointer;
+}
+
+.icon-button:hover {
+    color: tomato;
+}
+
+.icon-button.danger:hover {
+    color: #b71c1c;
+}
+
+/* ==================== МОДАЛЬНОЕ ОКНО ==================== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 900; /* ниже, чем у уведомления (1000) */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.modal {
+    width: 100%;
+    max-width: 540px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 25px 30px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: tomato;
+}
+
+.modal p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.modal-body h4 {
+    margin: 18px 0 8px 0;
+    font-size: 16px;
+}
+
+/* Строка "название — значение" */
+.modal-row {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 10px;
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.modal-total {
+    margin-top: 15px !important;
+    font-weight: 700;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #dddddd;
+}
+
+.modal-footer button {
+    padding: 10px 28px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-gray {
+    background-color: #f1eee9;
+    color: black;
+}
+
+.btn-green {
+    background-color: #2e9b4f;
+    color: white;
+}
+
+.btn-red {
+    background-color: #b71c1c;
+    color: white;
+}
+
+.modal-footer button:hover {
+    opacity: 0.85;
+}
+
+/* Форма редактирования */
+.edit-form label {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 10px;
+    align-items: center;
+    margin: 6px 0;
+    font-size: 15px;
+}
+
+.edit-form input,
+.edit-form select,
+.edit-form textarea {
+    width: 100%;
+    padding: 6px 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+}
+
+.edit-form textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+@media (max-width: 600px) {
+    .modal {
+        padding: 20px;
+    }
+    .modal-row,
+    .edit-form label {
+        grid-template-columns: 1fr;
+        gap: 4px;
+    }
+}
